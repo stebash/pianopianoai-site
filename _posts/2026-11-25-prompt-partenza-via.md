@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Automatizzare senza complicarsi la vita"
-subtitle: "Prima di chiedere a un agente AI di lavorare al posto nostro, vale la pena capire quali attività possono già essere affidate a un'automazione molto più semplice."
+title: "Prompt, partenza… via! Che cosa succede quando premi Invio"
+subtitle: "Scriviamo una domanda, premiamo un pulsante e dopo pochi istanti compaiono delle parole. In mezzo, però, succedono parecchie cose. Proviamo a seguire il viaggio di un prompt.."
 date: 2026-11-25 08:30:00 +0100
 image: /images/14-Percorso di un prompt sulla scrivania.png
 substack: "https://pianopianoai.substack.com/p/prompt-partenza-via-che-cosa-succede"
