@@ -1,9 +1,3 @@
-
-
-
-
-
-
 ---
 layout: post
 title: "L’intelligenza artificiale si ricorda di me?"
